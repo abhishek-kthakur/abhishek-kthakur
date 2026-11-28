@@ -1,7 +1,7 @@
 <h1 align="center">Abhishek Kumar Thakur</h1>
 
 <p align="center">
-  <b>IoT &amp; Embedded Systems Engineer</b> · Field Hardware Deployment &amp; Troubleshooting<br/>
+  <b>Embedded Systems &amp; Industrial IoT</b> · Field Hardware Deployment &amp; Troubleshooting<br/>
   Final-year B.Sc. (Hons.) Electronics · Acharya Narendra Dev College, University of Delhi
 </p>
 
@@ -32,7 +32,7 @@ and the unglamorous part that makes systems work: soldering, wiring, multimeter 
 <tr>
 <td width="60%" valign="top">
 
-#### 🌱 [SRIJAN · AgroSmart](https://github.com/01AbhiThakur/srijan-agrosmart)
+#### 🌱 [SRIJAN · AgroSmart](https://github.com/abhishek-kthakur/srijan-agrosmart)
 **End-to-end smart agriculture system for small and large farms.**
 
 Field sensors track soil health, nutrients and weather; an on-farm gateway turns the data into decisions;
@@ -83,7 +83,7 @@ flowchart TB
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[SRIJAN AgroSmart](https://github.com/01AbhiThakur/srijan-agrosmart)** · 2025–26 | Distributed precision-agriculture IoT: sensing, gateway decisions, automated irrigation | ESP32 · FreeRTOS · LoRa · RS-485/Modbus · GPS · RP2040 · Supabase |
+| **[SRIJAN AgroSmart](https://github.com/abhishek-kthakur/srijan-agrosmart)** · 2025–26 | Distributed precision-agriculture IoT: sensing, gateway decisions, automated irrigation | ESP32 · FreeRTOS · LoRa · RS-485/Modbus · GPS · RP2040 · Supabase |
 | **Smart AC Controller** · 2024–25 | IR-based intelligent cooling for legacy ACs with a local-control mobile app and scheduling · *2nd place, Innovation Odyssey, Electromania 2025* | ESP32 · IR · DHT11 · React Native · Wi-Fi |
 | **Sensor Bank Gateway** · 2024–25 | Central repository of sensor parameters with AI/ML image recognition for instant sensor identification · *presented at Shodh Udaan 2025* | Python · ML · Web |
 
