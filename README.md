@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/abhishek-kumar-thakur-48b787278/"><img src="https://img.shields.io/badge/LinkedIn-Abhishek%20Kumar%20Thakur-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:abhishej20110029356@gmail.com"><img src="https://img.shields.io/badge/Email-abhishej20110029356%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Location-New%20Delhi%2C%20India-555555?logo=googlemaps&logoColor=white" alt="Location"/>
   <img src="https://img.shields.io/badge/Open%20to-Embedded%20%C2%B7%20IoT%20%C2%B7%20Field%20Engineering-2E7D32" alt="Open to"/>
 </p>
 
